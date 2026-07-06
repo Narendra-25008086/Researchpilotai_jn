@@ -20,6 +20,10 @@ def get_env(key):
         state_key_map = {
             "OPENAI_API_KEY": "custom_openai_key",
             "GROQ_API_KEY": "custom_groq_key",
+            "GEMINI_API_KEY": "custom_gemini_key",
+            "HUGGINGFACE_API_KEY": "custom_huggingface_key",
+            "OPENROUTER_API_KEY": "custom_openrouter_key",
+            "PLATFORM_CLAUDE_API_KEY": "custom_claude_key",
             "NEWS_API_KEY": "custom_news_key",
             "ALPHA_VANTAGE_API_KEY": "custom_alpha_key",
             "IMGBB_API_KEY": "custom_imgbb_key"

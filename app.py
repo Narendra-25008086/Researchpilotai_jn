@@ -268,6 +268,10 @@ with st.sidebar:
         with st.expander("🔑 Personal API Keys (Optional)", expanded=False):
             st.text_input("OpenAI API Key", type="password", key="custom_openai_key", help="Enter personal key to override system keys")
             st.text_input("Groq API Key", type="password", key="custom_groq_key")
+            st.text_input("Gemini API Key", type="password", key="custom_gemini_key")
+            st.text_input("Hugging Face API Key", type="password", key="custom_huggingface_key")
+            st.text_input("OpenRouter API Key", type="password", key="custom_openrouter_key")
+            st.text_input("Claude API Key", type="password", key="custom_claude_key")
             st.text_input("NewsAPI Key", type="password", key="custom_news_key")
             st.text_input("Alpha Vantage Key", type="password", key="custom_alpha_key")
 
@@ -282,6 +286,10 @@ with st.sidebar:
     for label, env_key in [
         ("OpenAI", "OPENAI_API_KEY"),
         ("Groq", "GROQ_API_KEY"),
+        ("Gemini", "GEMINI_API_KEY"),
+        ("Hugging Face", "HUGGINGFACE_API_KEY"),
+        ("OpenRouter", "OPENROUTER_API_KEY"),
+        ("Claude", "PLATFORM_CLAUDE_API_KEY"),
         ("LangSmith", "LANGSMITH_API_KEY"),
         ("NVIDIA", "NVIDIA_API_KEY"),
         ("NewsAPI", "NEWS_API_KEY"),
@@ -378,8 +386,14 @@ st.markdown(main_bg_style, unsafe_allow_html=True)
 
 st.markdown(
     """
-<div class='main-title'>RESEARCHPILOT AI</div>
-<div class='sub-title'>Live Multi-Agent Research & Report Generator</div>
+<div class='hero-shell'>
+  <div class='main-title'>RESEARCHPILOT AI</div>
+  <div class='sub-title'>Live Multi-Agent Research & Report Generator</div>
+  <div class='research-pill-row'>
+    <span class='research-pill'><span class='pulse-dot'></span>Research pipeline active</span>
+    <span class='research-pill'>⚡ Multi-agent validation</span>
+  </div>
+</div>
 """,
     unsafe_allow_html=True,
 )
